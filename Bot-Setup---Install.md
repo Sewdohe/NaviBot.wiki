@@ -7,7 +7,7 @@
 <img width="1406" height="259" alt="image" src="https://github.com/user-attachments/assets/7c4e1fba-76da-44b6-99e6-f18c39178210" />
 5. Copy your bot token and store it someplace safe! You'll need it shortly.
 6. Use the "discord provided" install link in your browser to add the bot to your owned server
-7. Download the latest version of the bot from the [releases tab](https://github.com/Sewdohe/NaviBot/releases/latest)
+7. Download the latest version of the bot from the releases tab
 8. Extract the downloaded zip somewhere on your PC.
   - It's advised to add the bot somewhere in your operating systems $PATH variable - unless you're running it on a panel or something!
 9. Find the .env.example file (you may have to enable show hidden files) and paste your discord bot token in there.
